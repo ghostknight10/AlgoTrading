@@ -1,6 +1,6 @@
 {
     "created_at": "2026-10-24",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-02",
     "initial_capital": 1000000.0,
     "cash_balance": 1000000.0,
     "etf_portfolio": {
@@ -10,7 +10,7 @@
             "MAFANG.NS": {
                 "shares": 340,
                 "entry_price": 244.49000549316406,
-                "peak_price": 246.5500030517578,
+                "peak_price": 247.3000030517578,
                 "entry_date": "2026-10-26"
             },
             "MASPTOP50.NS": {
@@ -435,6 +435,13 @@
             "date": "2026-12-01",
             "total_val": 1013172.5092870065,
             "etf_val": 513172.5092870064,
+            "stock_val": 500000.0,
+            "cash_total": 583326.4854070016
+        },
+        {
+            "date": "2026-12-02",
+            "total_val": 1012410.875082142,
+            "etf_val": 512410.8750821419,
             "stock_val": 500000.0,
             "cash_total": 583326.4854070016
         }
