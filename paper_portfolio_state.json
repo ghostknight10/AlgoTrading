@@ -1,6 +1,6 @@
 {
     "created_at": "2026-10-24",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-08",
     "initial_capital": 1000000.0,
     "cash_balance": 1000000.0,
     "etf_portfolio": {
@@ -22,7 +22,7 @@
             "PHARMABEES.NS": {
                 "shares": 3178,
                 "entry_price": 26.219999313354492,
-                "peak_price": 31.18000030517578,
+                "peak_price": 31.200000762939453,
                 "entry_date": "2026-10-26"
             },
             "MON100.NS": {
@@ -34,7 +34,7 @@
             "ITBEES.NS": {
                 "shares": 2344,
                 "entry_price": 35.540000915527344,
-                "peak_price": 38.310001373291016,
+                "peak_price": 38.630001068115234,
                 "entry_date": "2026-10-26"
             }
         }
@@ -484,6 +484,13 @@
             "date": "2026-12-07",
             "total_val": 1014646.4683171578,
             "etf_val": 514646.46831715776,
+            "stock_val": 500000.0,
+            "cash_total": 583326.4854070016
+        },
+        {
+            "date": "2026-12-08",
+            "total_val": 1018479.9642888375,
+            "etf_val": 518479.96428883745,
             "stock_val": 500000.0,
             "cash_total": 583326.4854070016
         }
