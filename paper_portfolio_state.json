@@ -1,6 +1,6 @@
 {
     "created_at": "2026-10-24",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-01",
     "initial_capital": 1000000.0,
     "cash_balance": 1000000.0,
     "etf_portfolio": {
@@ -743,6 +743,13 @@
             "date": "2026-12-31",
             "total_val": 992001.059043911,
             "etf_val": 492001.059043911,
+            "stock_val": 500000.0,
+            "cash_total": 653983.4589920312
+        },
+        {
+            "date": "2027-01-01",
+            "total_val": 997750.4321060448,
+            "etf_val": 497750.4321060448,
             "stock_val": 500000.0,
             "cash_total": 653983.4589920312
         }
